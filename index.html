@@ -1083,6 +1083,24 @@
 <div aria-label="Google reviews slider" class="g-slider-shell">
 <div class="g-slider" id="gReviewSlider" tabindex="0">
 <div class="g-slide"><article class="g-review">
+<div class="g-head"><div aria-hidden="true" class="g-avatar"></div><div class="g-meta"><div class="g-name">Ali Walls</div><div class="g-sub">2 days ago</div></div><img alt="Google" class="ob-google-source-icon" decoding="async" loading="lazy" src="https://www.google.com/favicon.ico"/></div>
+<div class="g-stars"><span aria-label="5 out of 5 stars" class="ob-five-stars">★★★★★</span><span class="g-badge">Google review</span></div>
+<p class="g-text">Wow!!! Words cannot express how grateful I am for Julio and his brother Claudio!! They went truly above and beyond helping me to update our Jeep at an extremely reasonable price! We will definitely be back!!</p>
+<div class="g-reply"><div class="g-reply-k">Owner</div><div class="g-reply-v">Thank you so much Ali and welcome to the offroadbrothers family</div></div>
+</article></div>
+<div class="g-slide"><article class="g-review">
+<div class="g-head"><div aria-hidden="true" class="g-avatar"></div><div class="g-meta"><div class="g-name">Brayden Brechler</div><div class="g-sub">a week ago</div></div><img alt="Google" class="ob-google-source-icon" decoding="async" loading="lazy" src="https://www.google.com/favicon.ico"/></div>
+<div class="g-stars"><span aria-label="5 out of 5 stars" class="ob-five-stars">★★★★★</span><span class="g-badge">Google review</span></div>
+<p class="g-text">Outstanding work on an installing a new level kit, wheels, tires, and CAT system on my Nissan Titan Pro 4x! Julio and Claudio did an outstanding job and were very helpful with helping me select my upgrades! Finished in one day! Very flexible with scheduling and have great recommendations for any type of vehicle! Highly recommend!</p>
+<div class="g-reply"><div class="g-reply-k">Owner</div><div class="g-reply-v">thank you brayden and welcome to the offroadbrothers family</div></div>
+</article></div>
+<div class="g-slide"><article class="g-review">
+<div class="g-head"><div aria-hidden="true" class="g-avatar"></div><div class="g-meta"><div class="g-name">Noah Mirza</div><div class="g-sub">a month ago</div></div><img alt="Google" class="ob-google-source-icon" decoding="async" loading="lazy" src="https://www.google.com/favicon.ico"/></div>
+<div class="g-stars"><span aria-label="5 out of 5 stars" class="ob-five-stars">★★★★★</span><span class="g-badge">Google review</span></div>
+<p class="g-text">Julio and Claudio did an excellent job on my truck. Julio put in lots of time and effort guiding me through the process over the phone. Great customer service and very fast turnaround. Car looks and drives great. Thank you Offroad Brothers!</p>
+<div class="g-reply"><div class="g-reply-k">Owner</div><div class="g-reply-v">thanks noah welcome to offroad brothers family</div></div>
+</article></div>
+<div class="g-slide"><article class="g-review">
 <div class="g-head"><div aria-hidden="true" class="g-avatar"></div><div class="g-meta"><div class="g-name">T M</div><div class="g-sub">2 days ago</div></div><img alt="Google" class="ob-google-source-icon" decoding="async" loading="lazy" src="https://www.google.com/favicon.ico"/></div>
 <div class="g-stars"><span aria-label="5 out of 5 stars" class="ob-five-stars">★★★★★</span><span class="g-badge">Google review</span></div>
 <p class="g-text">This was my second experience with Offroad brothers and it feels as if I’ve known them forever. Great guys!! I got my wheels replaced, aligned and balanced. Also looked into the feasibility of an extra wheel and slightly larger-than-stock …</p>
@@ -1734,7 +1752,7 @@
 </a>
 </div>
 <div class="footer-copy">
-      © <span id="year"></span> Offroad Brothers 4WD Store • 14300 Northwest Fwy SUITE A-23, Houston, TX 77040 • (281) 406-8738
+      © <span id="year">2027</span> Offroad Brothers 4WD Store • 14300 Northwest Fwy SUITE A-23, Houston, TX 77040 • (281) 406-8738
       <div class="footer-built">Built by <a href="https://snrgweb.com" rel="noopener" target="_blank">SNRG WEB</a></div>
 </div>
 </div>
@@ -1763,6 +1781,15 @@
   const keyOf = (s) => norm(s).toLowerCase();
 
   const DICT = {
+  "wow!!! words cannot express how grateful i am for julio and his brother claudio!! they went truly above and beyond helping me to update our jeep at an extremely reasonable price! we will definitely be back!!": "¡¡¡Wow!!! ¡¡No hay palabras para expresar lo agradecida que estoy con Julio y su hermano Claudio!! ¡Realmente hicieron mucho más de lo esperado para ayudarme a mejorar nuestro Jeep a un precio extremadamente razonable! ¡¡Sin duda volveremos!!",
+  "thank you so much ali and welcome to the offroadbrothers family": "Muchas gracias, Ali, y bienvenida a la familia Offroad Brothers.",
+  "outstanding work on an installing a new level kit, wheels, tires, and cat system on my nissan titan pro 4x! julio and claudio did an outstanding job and were very helpful with helping me select my upgrades! finished in one day! very flexible with scheduling and have great recommendations for any type of vehicle! highly recommend!": "¡Excelente trabajo al instalar un nuevo kit de nivelación, rines, llantas y sistema CAT en mi Nissan Titan Pro 4x! ¡Julio y Claudio hicieron un trabajo excelente y me ayudaron mucho a elegir las mejoras! ¡Terminaron en un día! ¡Muy flexibles con los horarios y excelentes recomendaciones para cualquier tipo de vehículo! ¡Muy recomendados!",
+  "thank you brayden and welcome to the offroadbrothers family": "Gracias, Brayden, y bienvenido a la familia Offroad Brothers.",
+  "julio and claudio did an excellent job on my truck. julio put in lots of time and effort guiding me through the process over the phone. great customer service and very fast turnaround. car looks and drives great. thank you offroad brothers!": "Julio y Claudio hicieron un excelente trabajo en mi camioneta. Julio dedicó mucho tiempo y esfuerzo a orientarme por teléfono durante el proceso. Excelente atención al cliente y entrega muy rápida. El vehículo se ve y se maneja genial. ¡Gracias, Offroad Brothers!",
+  "thanks noah welcome to offroad brothers family": "Gracias, Noah, bienvenido a la familia Offroad Brothers.",
+  "a week ago": "hace 1 semana",
+  "a month ago": "hace 1 mes",
+
   "call now": "Llamar ahora",
   "get a quote": "Obtener cotización",
   "explore services": "Ver servicios",
